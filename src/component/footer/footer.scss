@@ -1,0 +1,165 @@
+@use "../../scss/main.scss" as *;
+@use "../../scss/theme/theme.scss" as *;
+
+footer {
+  padding: 61px 0;
+  background: $color-lightblack;
+  @media (max-width: 1024px) {
+    padding: 35px 0;
+  }
+  @media (max-width: 568px) {
+    padding: 50px 0 80px;
+  }
+  @media (max-width: 320px) {
+    padding: 25px 0 40px;
+  }
+  .container {
+    max-width: 1227px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .grid {
+      display: grid;
+      grid-template-columns: 99px 1fr;
+      gap: 130px;
+      padding: 0 0 100px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+      @media (max-width: 1024px) {
+        grid-template-columns: 57px 1fr;
+        gap: 50px;
+        padding: 0 0 59px;
+      }
+      @media (max-width: 568px) {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 0 0 20px;
+      }
+      .footer-logo {
+        .logo {
+          cursor: pointer;
+          display: block;
+          img {
+            max-width: 100%;
+            @media (max-width: 1024px) {
+              max-width: 57px;
+            }
+            @media (max-width: 320px) {
+                max-width: 45px;
+              }
+          }
+        }
+      }
+      .all-content-alignment {
+        display: flex;
+        justify-content: space-between;
+        @media (max-width: 568px) {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+         @media (max-width: 320px) {
+          gap: 20px;
+              }
+        .first {
+          p {
+            color: $color-grey400;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            margin: 0 0 16px;
+            line-height: normal;
+            @media (max-width: 1024px) {
+              font-size: 10px;
+              margin: 0 0 10px;
+            }
+            @media (max-width: 568px) {
+              font-size: 20px;
+            }
+             @media (max-width: 320px) {
+                font-size: 16px;
+              }
+          }
+          a {
+            display: block;
+            cursor: pointer;
+            color: $color-grey400;
+            font-size: 16px;
+            font-style: normal;
+            text-decoration: none;
+            font-weight: 500;
+            line-height: 26px;
+            @media (max-width: 1024px) {
+              font-size: 10px;
+              line-height: 16px;
+            }
+            @media (max-width: 568px) {
+              font-size: 20px;
+              line-height: 28px;
+            }
+             @media (max-width: 320px) {
+                font-size: 16px;
+                line-height: 24px;
+              }
+          }
+          .social-link {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px 0 0;
+          }
+        }
+        .center {
+          a {
+            display: block;
+            cursor: pointer;
+            color: $color-grey400;
+            font-size: 16px;
+            font-style: normal;
+            text-decoration: none;
+            font-weight: 500;
+            line-height: 26px;
+            @media (max-width: 1024px) {
+              font-size: 10px;
+              font-style: normal;
+              font-weight: 500;
+              line-height: 16px;
+            }
+            @media (max-width: 568px) {
+              font-size: 20px;
+              line-height: 28px;
+            }
+            @media (max-width: 320px) {
+                font-size: 16px;
+                line-height: 24px;
+              }
+          }
+        }
+      }
+    }
+    .grid-right {
+      padding: 20px 0 0;
+      @media (max-width: 1024px) {
+        padding: 11px 0 0;
+      }
+      p {
+        color: $color-grey400;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        @media (max-width: 1024px) {
+          font-size: 10px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+        }
+        @media (max-width: 568px) {
+          font-size: 14px;
+        }
+        @media (max-width: 320px) {
+                font-size: 12px;
+                line-height: 20px;
+              }
+      }
+    }
+  }
+}

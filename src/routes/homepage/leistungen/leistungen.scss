@@ -1,0 +1,259 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+
+.leistungen {
+  padding: 190px 0 72px;
+  overflow: hidden;
+  @media (max-width: 1024px) {
+    padding: 39px 0px 46px;
+  }
+  @media (max-width: 320px) {
+            padding: 20px 0;
+              }
+  .container-md3 {
+    max-width: 1308px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .text {
+      padding: 0 0 73px;
+      @media (max-width: 1024px) {
+        padding: 0px 0px 39px;
+      }
+      span {
+        display: block;
+        color: $color-gray;
+        font-size: 30.031px;
+        font-style: normal;
+        margin: 0 0 27px;
+        font-weight: 500;
+        line-height: normal;
+        letter-spacing: -1.502px;
+        @media (max-width: 1024px) {
+          font-size: 16px;
+          letter-spacing: -0.8px;
+          margin: 0px 0px 15px;
+        }
+        @media (max-width: 320px) {
+          font-size: 14px;
+        }
+      }
+      h2 {
+        max-width: 900px;
+        color: #000;
+        font-size: 38.442px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        @media (max-width: 1024px) {
+          font-size: 22px;
+          max-width: 520px;
+        }
+        @media (max-width: 568px) {
+          font-size: 20px;
+        }
+        @media (max-width: 320px) {
+          font-size: 16px;
+        }
+      }
+    }
+    .web-view {
+      position: relative;
+      display: block;
+      box-sizing: border-box;
+      .left-aro {
+        position: absolute;
+        top: -128px;
+        right: 83px;
+        @media (max-width: 1024px) {
+          position: absolute;
+          top: -80px;
+          right: 50px;
+        }
+        @media (max-width: 568px) {
+          display: none;
+        }
+        img {
+          cursor: pointer;
+          height: 22px;
+          width: 22px;
+          @media (max-width: 1024px) {
+            height: 15px;
+            width: 15px;
+          }
+        }
+      }
+      .right-aro {
+        position: absolute;
+        top: -128px;
+        right: 0;
+        @media (max-width: 1024px) {
+          position: absolute;
+          top: -80px;
+          right: 0;
+        }
+        @media (max-width: 568px) {
+          display: none;
+        }
+        img {
+          cursor: pointer;
+          height: 22px;
+          width: 22px;
+          @media (max-width: 1024px) {
+            height: 15px;
+            width: 15px;
+          }
+        }
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        @media (max-width: 568px) {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+        .card1 {
+          border-bottom: 4px solid rgba(0, 0, 0, 0.2);
+          border: 2px solid $color-white200;
+          background-color: #fff;
+          padding: 30px 50px;
+          @media (max-width: 1024px) {
+            padding: 20px;
+          }
+          @media (max-width: 320px) {
+                border: 1px solid $color-white200;
+                padding: 10px;
+              }
+          .icons {
+            padding: 0 0 55px;
+            @media (max-width: 1024px) {
+              padding: 0 0 30px;
+            }
+            @media (max-width: 568px) {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            }
+            img {
+              max-width: 70px;
+              display: block;
+              @media (max-width: 1024px) {
+                max-width: 38px;
+              }
+              @media (max-width: 568px) {
+                max-width: 100px;
+              }
+            }
+          }
+          .card-text {
+            @media (max-width: 568px) {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+            }
+            h3 {
+              color: $color-grey300;
+              font-size: 20px;
+              font-style: normal;
+              font-weight: 500;
+              margin: 0 0 23px;
+              line-height: normal;
+              letter-spacing: -1px;
+              @media (max-width: 1024px) {
+                font-size: 11.577px;
+                letter-spacing: -0.579px;
+                margin: 0px 0px 13px;
+              }
+              @media (max-width: 568px) {
+                font-size: 25px;
+                letter-spacing: -1px;
+                margin: 0 0 25px;
+                text-align: center;
+              }
+              @media (max-width: 320px) {
+                font-size: 20px;
+              }
+            }
+            p {
+              min-height: 108px;
+              color: $color-grey200;
+              font-size: 14px;
+              font-style: normal;
+              font-weight: 400;
+              line-height: 27px;
+              margin: 0 0 59px;
+              letter-spacing: -0.7px;
+              max-width: 310px;
+              @media (max-width: 1024px) {
+                font-size: 8px;
+                min-height: auto;
+                line-height: 15.629px;
+                letter-spacing: -0.405px;
+                margin: 0 0 50px;
+              }
+              @media (max-width: 568px) {
+                font-size: 15px;
+                margin: 0 0 60px;
+                letter-spacing: -0.7px;
+                line-height: 25px;
+                text-align: center;
+              }
+              @media (max-width: 320px) {
+                font-size: 12px;
+                margin: 0 0 20px 0;
+              }
+            }
+            .card-paragraph {
+              margin-bottom: 85px;
+              @media (max-width: 1024px) {
+                margin-bottom: 40px;
+              }
+            }
+            .card-paragraph2 {
+              margin-bottom: 65px;
+              @media (max-width: 1024px) {
+                margin-bottom: 200px;
+              }
+            }
+            .paragraph3 {
+              @media (max-width: 1024px) {
+                margin-bottom: 28px;
+              }
+            }
+            .text-btn {
+              display: flex;
+              align-items: center;
+              gap: 32px;
+              cursor: pointer;
+              // transform: translateX(0px);
+              transition: 0.3s ease;
+              span {
+                display: block;
+                color: $color-black300;
+                font-size: 15px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 17px;
+                letter-spacing: 0px;
+                margin: 0;
+                @media (max-width: 320px) {
+                font-size: 12px;
+              }
+              }
+              img {
+                transition: 0.5s ease;
+                @media (max-width: 320px) {
+                width: 15px;
+              }
+              }
+            }
+            .text-btn:hover img {
+              transform: translateX(-5px);
+            }
+          }
+        }
+      }
+    }
+  }
+}

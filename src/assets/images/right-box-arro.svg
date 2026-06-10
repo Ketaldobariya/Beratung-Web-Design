@@ -1,0 +1,122 @@
+h1,h2,h3,h4,h5,h6,p
+span
+bold
+strong
+b
+i
+a href target
+image
+video
+iframe
+hr
+u
+<form></form>
+input type= text file time and date ,time date email name number password place 
+label
+button aria label
+ul li
+ol li
+sub =12th
+sup= o2
+
+table 
+theade tr th
+tbody tr td
+cell spacing 
+cell padding 
+
+padding top bottom left right 
+padding left
+padding right
+padding bottom
+padding top
+margin top bottom left right 
+margin-left
+margin-bottom
+margin-right
+margin-top
+
+display flex
+align item center 
+justify contant center
+justify contant space beetween
+justify contant space arounf 
+display grid 
+grid template column :repete() 1fr ,500px 
+gap
+gap-x
+gap-y
+col-span 
+background image :url
+background color
+background color transperant ;
+object fit cover
+color #fff #000 
+backgrounf fit cover 
+background attach fit cover
+max-width
+max-height
+width
+height
+min-width
+min-height
+postion:fixed sticky relative absolut =top right bottom left
+z index:;
+over flow auto 
+over flow hidden
+overflow-x:auto
+overflow-y:auto
+overflow scroll
+margin 0 auto
+display none
+display block
+font size 
+font weight
+font style bold italic underline
+text decoration :none uppercase lowercase 
+
+border solid dashed dotted 
+border-radius
+border-left
+border-right
+border-bottom
+border-top
+
+
+:hover 
+
+befor after contant=""
+
+
+scal();
+scal-x
+scal-y
+opacity
+transition .3s ease ease-in ease-in-out
+transform 
+transform-x
+transform-y
+media query 
+media(max-width:1280px){
+}
+media(max-width:1024px){
+}
+media(max-width:768px){
+}
+media(max-width:576px){
+}
+media(max-width:320px){
+}
+
+nodemoduls -> ma file badhi download thayeli te ama batave 
+packge jason -> file na version ma name batave kyu version chhe te batave
+
+src-> assets image video logo font
+component header footer
+routes homepage
+scss theme typography font button $___
+
+three type css na ->
+internal external inline
+
+

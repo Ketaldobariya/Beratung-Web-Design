@@ -1,0 +1,173 @@
+@use "../../../scss/theme/theme" as *;
+@use "../../../scss/main.scss" as *;
+.uber {
+  border-radius: 40px 40px 0 0;
+  background-color: $color-lightblack;
+  padding: 40px 0 110px;
+  overflow: hidden;
+  @media (max-width: 1024px) {
+    border-radius: 23.167px 23.167px 0px 0px;
+    padding: 22px 0px 55px;
+  }
+  @media (max-width: 568px) {
+    border-radius: 23.167px 23.167px 0px 0px;
+    padding: 53px 0px 90px;
+  }
+  @media (max-width: 320px) {
+    padding: 30px 0 25px;
+  }
+  .container-md2 {
+    max-width: 1311px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .section-header-alignment {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 0 85px;
+      @media (max-width: 568px) {
+        padding: 0px 0px 29px;
+      }
+      .left-alignment {
+        display: flex;
+        align-items: center;
+        gap: 69px;
+        @media (max-width: 1024px) {
+          gap: 39px;
+        }
+        p {
+          color: $color-grey100;
+          font-size: 36.667px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+          letter-spacing: -1.833px;
+          @media (max-width: 1024px) {
+            font-size: 21px;
+            letter-spacing: -1.05px;
+          }
+        }
+        h2 {
+          color: $color-white200;
+          font-size: 36.667px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+          @media (max-width: 1024px) {
+            font-size: 21px;
+            letter-spacing: -1.05px;
+          }
+        }
+      }
+      span {
+        display: block;
+        color: $color-white200;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        @media (max-width: 1024px) {
+          font-size: 12px;
+        }
+      }
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 522px;
+      gap: 109px;
+      margin-left: 110px;
+      @media (max-width: 1024px) {
+        grid-template-columns: 1fr 300px;
+        margin-left: 55px;
+        gap: 20px;
+      }
+      @media (max-width: 568px) {
+        grid-template-columns: 1fr;
+        margin-left: 0px;
+        gap: 26px;
+      }
+    
+    .grid-items {
+      @media (max-width: 568px) {
+        order: 2;
+      }
+      p {
+        margin: 0 0 20px;
+        color: $color-grey200;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 19px;
+        letter-spacing: -0.8px;
+        @media (max-width: 1024px) {
+          font-size: 10px;
+          letter-spacing: -0.5px;
+          margin: 0px 0px 10px;
+        }
+        @media (max-width: 568px) {
+          font-size: 12px;
+          line-height: 20px;
+          margin: 0px;
+        }
+      }
+        .line {
+          border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+           @media (max-width:568px){
+            margin: 17px 0px 0px;
+           }
+        }
+        .btn {
+          margin: 25px 0 0;
+          border: 1px solid #fff;
+          width: fit-content;
+          color: #fff;
+          display: flex;
+          align-items: center;
+          cursor: pointer;
+          transform: scale(1);
+          transition: 0.3s ease;
+          @media (max-width: 1024px) {
+            margin: 14px 0px 0px;
+          }
+          .text {
+            padding: 10px 20px;
+            border-right: 1px solid #fff;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+            letter-spacing: -1px;
+            @media (max-width: 1024px) {
+              font-size: 12px;
+              letter-spacing: -0.6px;
+              padding: 5px 11px;
+            }
+          }
+          .icon {
+            padding: 10px;
+            @media (max-width: 1024px) {
+              padding: 5px;
+            }
+            img {
+              display: block;
+              max-width: 100%;
+              @media (max-width: 1024px) {
+                max-width: 13px;
+              }
+            }
+          }
+        }
+        .btn:hover {
+          transform: scale(1.05);
+        }
+      }
+      .right-img {
+        img {
+          width: 100%;
+          display: block;
+        }
+      }
+    }
+  }
+}
+

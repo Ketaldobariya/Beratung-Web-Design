@@ -1,0 +1,124 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+
+.effektiveText {
+  .image-text-box {
+    position: relative;
+    .herobanner-img {
+      height: 730px;
+      width: 100%;
+      @media (max-width: 1024px) {
+        height: 422px;
+      }
+      @media (max-width: 568px) {
+        height: 390px;
+        display: block;
+      }
+      @media (max-width: 320px) {
+        height: 280px;
+        display: block;
+      }
+    }
+    .downArro {
+      position: absolute;
+      top: -50px;
+      right: 100px;
+      @media (max-width: 1024px) {
+        position: absolute;
+        top: -24px;
+        right: 57px;
+      }
+      @media (max-width: 568px) {
+        display: none;
+      }
+      img {
+        display: block;
+        max-width: 100px;
+        cursor: pointer;
+        @media (max-width: 1024px) {
+          max-width: 55px;
+        }
+      }
+    }
+    .box-alignment {
+      background-image: url(../../../assets/images/background-green.png);
+      background-repeat: no-repeat;
+      background-size: cover;
+      max-width: 625px;
+      width: 100%;
+      position: absolute;
+      right: 75px;
+      padding: 108px 20px 77px;
+      bottom: -60px;
+      @media (max-width: 1024px) {
+        max-width: 361px;
+        padding: 62px 20px 40px;
+      }
+      @media (max-width: 568px) {
+        right: 20px;
+        max-width: 360px;
+      }
+      @media (max-width: 320px) {
+        right: 20px;
+        bottom: -40px;
+        max-width: 150px;
+        max-height: 180px;
+      }
+      .sub-box {
+        max-width: 303px;
+        margin: 0 auto;
+        @media (max-width: 1024px) {
+          max-width: 175px;
+        }
+        @media (max-width: 320px) {
+          right: 20px;
+          max-width: 130px;
+        }
+        .icons {
+          padding: 0 0 42px;
+          @media (max-width: 1024px) {
+            padding: 0px 0px 24px;
+          }
+          @media (max-width: 320px) {
+            padding: 0 0 10px;
+          }
+
+          img {
+            display: block;
+            max-width: 100%;
+            @media (max-width: 1024px) {
+              max-width: 37px;
+            }
+            @media (max-width: 320px) {
+              max-width: 20px;
+            }
+          }
+        }
+        p {
+          color: black;
+          font-size: 30px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          letter-spacing: -1.5px;
+          max-width: 303px;
+          @media (max-width: 1024px) {
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: -0.9px;
+            max-width: 175px;
+          }
+          @media (max-width: 320px){
+            font-size: 12px;
+            letter-spacing: -1px;
+            max-width: 130px;
+       
+        
+       }
+        }
+      }
+    }
+  }
+}
