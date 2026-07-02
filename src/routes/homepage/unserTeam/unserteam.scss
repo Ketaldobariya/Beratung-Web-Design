@@ -114,10 +114,16 @@
           }
         }
       }
-      .cards {
+      .cardss-flex{
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
         gap: 20px;
+        grid-template-columns: repeat(3, 1fr);
+        .cards {
+        display: grid;
+        
+        gap: 20px;
+        overflow: hidden;
         @media (max-width: 1024px) {
           gap: 8px;
         }
@@ -191,6 +197,7 @@
             }
           }
         }
+      }
       }
     }
   }

@@ -106,8 +106,11 @@
       }
       .cards {
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 16px;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+        .slick-slide{
+          padding: 0 20px ;
+        }
         @media (max-width: 568px) {
           display: grid;
           grid-template-columns: 1fr;
@@ -256,4 +259,10 @@
       }
     }
   }
+}
+
+.cards .slick-center {
+  transform: scale(1.01);
+  opacity: 1;
+  transition: .3s ease-in-out;
 }
